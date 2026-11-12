@@ -23,7 +23,7 @@ name:     Yuri
 role:     BS Computer Science Student / Aspiring Full-Stack Developer
 status:   Student — learning by shipping
 focus:    Front-end ➜ Full-stack
-motto:    "Build things that are useful, playful, and visually polished."
+motto:    "A full stack developer is just a frontend developer who got curious"
 ```
 
 I like building things that are **useful, playful, and visually polished**. I'm a student who learns by shipping, and I'm currently growing from front-end work into full-stack.

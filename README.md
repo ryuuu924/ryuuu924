@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hi,%20I'm%20Yuri%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
 <a href="https://github.com/ryuuu924">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Full-Stack+Developer;Android+%2B+Web+Builder;I+learn+by+shipping+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Full-Stack+Developer;Android+%2B+Web+Builder;I+learn+by+building+%F0%9F%94%A8 alt="Typing SVG" />
 </a>
 
 
@@ -21,12 +21,12 @@
 ```yaml
 name:     Yuri
 role:     BS Computer Science Student / Aspiring Full-Stack Developer
-status:   Student — learning by shipping
+status:   Student — learning by building
 focus:    Front-end ➜ Full-stack
 motto:    "A full stack developer is just a frontend developer who got curious"
 ```
 
-I like building things that are **useful, playful, and visually polished**. I'm a student who learns by shipping, and I'm currently growing from front-end work into full-stack.
+I like building things that are **useful, engaging, and visually polished**. I'm a student who learns by building, and I'm currently growing from front-end work into full-stack.
 
 ---
 

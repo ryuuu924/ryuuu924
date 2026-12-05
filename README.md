@@ -104,8 +104,6 @@ Leveling up my fundamentals and data toolkit.
 
 </div>
 
-<details>
-<summary><b>📋 Full breakdown (click to expand)</b></summary>
 
 <br/>
 
@@ -116,8 +114,6 @@ Leveling up my fundamentals and data toolkit.
 | **Backend & Data** | Firebase (Authentication, Cloud Firestore with real-time listeners) · Supabase |
 | **Tooling** | Git · Node.js · Python 3.11 · Vercel |
 | **Currently learning** | Java & OOP · Excel · NumPy · pandas |
-
-</details>
 
 ---
 

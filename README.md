@@ -36,7 +36,7 @@ I like building things that are **useful, engaging, and visually polished**. I'm
 <tr>
 <td width="50%" valign="top">
 
-### 🏃 [ActiQuest]("https://github.com/ryuuu924/actiquest-android See repository")
+### 🏃 [ActiQuest](https://github.com/ryuuu924/actiquest-android "See repository")
 A **gamified campus wellness Android app** with QR-code fitness quests, class leaderboards, and a 3 km "Boss Battle" fun run.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
